@@ -73,7 +73,7 @@ pretrends <- function(betahat,
                                    postPeriodIndices = postPeriodIndices,
                                    tVec = tVec)$betaPostConditional
 
-  meanAfterPretesting_df <- data.frame(t= c(tVec[prePeriodIndices], tVec[postPeriodIndices], -1),
+  meanAfterPretesting_df <- data.frame(t= c(tVec[prePeriodIndices], tVec[postPeriodIndices], referencePeriod),
                                        meanAfterPretesting = c(meanBetaPre, meanBetaPost, 0 ))
 
   df_eventplot <- data.frame(t = tVec,
